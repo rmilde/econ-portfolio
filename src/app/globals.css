@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* ── Color tokens ─────────────────────────────────────────── */
+:root {
+  --primary:        #1d5d21;
+  --primary-subtle: #eaf3ea;
+  --primary-hover:  #155018;
+  --accent:         #5d211d;
+  --accent-subtle:  #f5eded;
+  --accent-hover:   #4e1a17;
+}
+
+.dark {
+  --primary:        #52a855;
+  --primary-subtle: #1a3520;
+  --primary-hover:  #469449;
+  --accent:         #c96b68;
+  --accent-subtle:  #3a1a1a;
+  --accent-hover:   #b55d5a;
+}
+
+@theme inline {
+  --color-primary:        var(--primary);
+  --color-primary-subtle: var(--primary-subtle);
+  --color-primary-hover:  var(--primary-hover);
+  --color-accent:         var(--accent);
+  --color-accent-subtle:  var(--accent-subtle);
+  --color-accent-hover:   var(--accent-hover);
+  --font-heading: var(--font-archivo-black);
+  --font-body:    var(--font-archivo-narrow);
+}
+
+/* ── Base ─────────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  font-family: var(--font-archivo-narrow), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-archivo-black), system-ui, sans-serif;
+}
